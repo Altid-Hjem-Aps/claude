@@ -49,6 +49,7 @@ Only what the code cannot show: why this approach, what was run, what was not.
 
 - The `Test:` line is for a tester who does not work in the code and did not make the change. One or two short Danish sentences, with æ, ø and å: what to do in the product and what should happen. Screens and buttons are named as the product shows them. Never a file, class, flag key or issue number. End with "(kun interne konti)" when the change is behind a flag that is on for internal accounts only. When nobody can see the change, the line is `Test: intet`.
 - No walkthrough of the diff, no file lists, no checklists, no headers.
+- No one is asked to review a pull request by hand. The issue's owner is its assignee, not its reviewer.
 - The repo's own CLAUDE.md may require extra lines, such as a test cost line. On those lines it wins.
 
 ## Slack
