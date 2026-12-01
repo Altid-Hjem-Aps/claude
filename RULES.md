@@ -18,14 +18,14 @@ Use /refine-issue to write and file an issue. This is the format:
 
 ## Pull requests
 
-- English. Title: a Conventional Commit with a scope, such as `fix(energi): show the saved budget right after saving`. It names the result, not the work.
+- English, except the `Test:` line. Title: a Conventional Commit with a scope, such as `fix(energi): show the saved budget right after saving`. It names the result, not the work.
 - The body is this and nothing else:
 
 ```
 What changed and why, in 1 to 3 plain sentences.
 
 Issue: a link to the Linear issue, or "none"
-Test: what to do and what should happen, or "nothing to see"
+Test: in Danish, what to do and what should happen, or "intet"
 Needs: only when real, such as an API deploy or a flag
 
 <details><summary>AI Details</summary>
@@ -33,8 +33,9 @@ The technical part: approach, trade-offs, what was verified and how.
 </details>
 ```
 
+- The `Test:` line is in clear, simple Danish, with æ, ø and å. It is the instruction for someone who did not make the change: what to do in the product, step by step, and what they should see. No code names, no issue numbers, nothing they would have to look up.
 - No walkthrough of the diff, no file lists, no checklists, no headers.
-- The repo's own CLAUDE.md may require extra lines or a language for a line, such as a Danish `Test:`. On those lines it wins.
+- The repo's own CLAUDE.md may require extra lines, such as a test cost line. On those lines it wins.
 
 ## Slack
 
