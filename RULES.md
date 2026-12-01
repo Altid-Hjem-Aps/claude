@@ -12,7 +12,11 @@ These are the Altid team rules for issues, pull requests and Slack. They apply t
   - For your information: nothing for the person to do. No mention and no Slack post.
 - Never remind or bump. When something changes, edit your earlier message. When nothing waits on it any more, delete it or mark it done.
 - A plain sentence first. Raw detail (logs, keys, code names) goes under it in a code block or a fold.
-- Verified or guess: say what you ran or read, and mark everything else as a guess.
+- Verified or guess: say what you ran or read, and mark everything else as a guess. Done means verified; anything less, say what is left.
+- No time estimates.
+- Never refer to an issue or pull request by its number alone: say what it is, then link it.
+- Only characters a person types on a keyboard: no em-dashes, no arrow symbols.
+- One language per message, never Danish and English mixed. Danish text uses æ, ø and å, never ae, oe or aa.
 - An agent posts or comments only when its user asked for that message. The user owns what goes out under their name.
 
 ## Issues (Linear)
@@ -47,7 +51,7 @@ Only what the code cannot show: why this approach, what was run, what was not.
 </details>
 ```
 
-- The `Test:` line is for a tester who does not work in the code and did not make the change. One or two short Danish sentences, with æ, ø and å: what to do in the product and what should happen. Screens and buttons are named as the product shows them. Never a file, class, flag key or issue number. End with "(kun interne konti)" when the change is behind a flag that is on for internal accounts only. When nobody can see the change, the line is `Test: intet`.
+- The `Test:` line is for a tester who does not work in the code and did not make the change. One or two short Danish sentences: what to do in the product and what should happen. Screens and buttons are named as the product shows them. Never a file, class, flag key or issue number. End with "(kun interne konti)" when the change is behind a flag that is on for internal accounts only. When nobody can see the change, the line is `Test: intet`.
 - No walkthrough of the diff, no file lists, no checklists, no headers.
 - No one is asked to review a pull request by hand. The issue's owner is its assignee, not its reviewer.
 - The repo's own CLAUDE.md may require extra lines, such as a test cost line. On those lines it wins.
