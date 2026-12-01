@@ -1,10 +1,13 @@
-These are the Altid team rules for issues, pull requests and Slack. If any other rule in this file contradicts them, tell the user loudly before you follow either.
+# Altid team rules
+
+These are the Altid team rules for issues, pull requests and Slack. They apply to work in Altid repos, Linear and Slack, and to people and agents alike. If any other rule in this file contradicts them, tell the user loudly before you follow either.
 
 ## Issues (Linear)
 
-- Use /refine-issue to write and file an issue. It holds the full format.
+Use /refine-issue to write and file an issue. This is the format:
+
 - English. Plain words first, the short form in parentheses after it.
-- Title: a verb plus a concrete result. No codes.
+- Title: a verb plus a concrete result. No internal codes (X9, F-112).
 - `## Context`: what is wrong or missing, who it affects, why it matters. The task, not the solution.
 - `## Goal`: one sentence that is true when the issue is done, answerable yes or no.
 - `## Out of scope`: what this issue does not cover.
@@ -15,20 +18,37 @@ These are the Altid team rules for issues, pull requests and Slack. If any other
 
 ## Pull requests
 
-- Title: a Conventional Commit with a scope, such as `fix(energi): ...`.
-- The body leads with what changed and why, in at most 5 lines.
-- Link the issue and say how to test the change.
-- No walkthrough of the diff, no file lists, no checklists, and no headers in a small PR.
-- The repo's own CLAUDE.md may require extra lines, such as `Test:`. On those lines it wins.
+- English. Title: a Conventional Commit with a scope, such as `fix(energi): show the saved budget right after saving`. It names the result, not the work.
+- The body is this and nothing else:
 
-## Slack (agents posting as a person)
+```
+What changed and why, in 1 to 3 plain sentences.
 
-- Post through altid-slack-mcp, never the official Slack connector.
+Issue: a link to the Linear issue, or "none"
+Test: what to do and what should happen, or "nothing to see"
+Needs: only when real, such as an API deploy or a flag
+
+<details><summary>AI Details</summary>
+The technical part: approach, trade-offs, what was verified and how.
+</details>
+```
+
+- No walkthrough of the diff, no file lists, no checklists, no headers.
+- The repo's own CLAUDE.md may require extra lines or a language for a line, such as a Danish `Test:`. On those lines it wins.
+
+## Slack
+
+- An agent posts through altid-slack-mcp, never the official Slack connector.
+- Anything with a body is a short bold topic line with the body as the first reply.
 - Put the point or the question in the first line.
 - At most 5 lines. The rest goes in Linear or Notion, with a link.
 - Reply in the existing thread, in the thread's language.
 - No abbreviations or internal names that need a lookup.
-- Mention a person only when that one person must act, and say what you need from them.
+- Mention only people who must act, each with what you need from them.
 - Never an FYI mention. Never @channel or @here from an agent.
 - Never ask a person something you can check yourself.
-- No status posts when nobody has to act.
+- No progress updates on your own work unless someone is waiting for it.
+
+## Comments (Linear and GitHub)
+
+- The Slack rules on length and mentions apply: the point first, at most 5 lines, the technical part in an AI Details fold.

@@ -16,17 +16,18 @@ Turn a rough idea into an issue that a person can understand in 30 seconds and A
 
 ## The house format
 
-The team's standard ("How we write Linear issues", Notion, owner Thor). The test: could someone outside the team read it once and say what needs to happen and why within 30 seconds?
+The format is the "Issues (Linear)" section of the Altid team rules in your user instructions (the `altid-team` block in `~/.claude/CLAUDE.md` or `~/.codex/AGENTS.md`). Follow it exactly. If the block is not there, stop and tell the user to run the installer from the claude repo.
 
-- English. Plain words first, the short form in parentheses after it ("our server (API)", "the consent screens in the onboarding (X9)"). Brand names in full: Altid Hjem, Altid Mad, Altid Energi. No user stories.
-- Title: a verb plus a concrete result. No codes.
+How to fill it well:
+
+- Brand names in full: Altid Hjem, Altid Mad, Altid Energi. No user stories.
 - Top lines, only when real: `**Decision needed:**` what, from whom. `**Blocked:**` by what.
-- `## Context`: what is wrong or missing, who it affects, why it matters. A few whole sentences. The task, not the solution. No history: link it.
-- `## Goal`: one sentence that is true when the issue is done, answerable yes or no. Never "better", "improve" or "at least".
-- `## Out of scope`: what this issue does not cover. Push the user on this; everyone under-fills it.
-- `## Acceptance criteria`: 3 to 6 checkboxes that together prove the Goal without repeating it. Each a result someone else can check, not a method ("the user can try again", not "add a retry button"). Include the boring ones (translations, tests updated) when relevant.
-- `## Links`: real links on descriptive words, never "see Slack" or a bare number. Slack: the exact message. Notion: the exact page or section. Figma: the exact frame ("select the frame, right-click, Copy link to selection"), one per screen or section touched.
-- Folded at the bottom: `+++ AI Details` on its own line, then the technical part, then `+++` on its own line. Paths and files, repro steps, constraints, what was already tried, exact technical names. Any language, as technical as needed. When the task touches a shared foundation (theme, routing, translations, auth, anything other modules build on), name the doc section that governs it here, not just the file: Alti will not plan foundation work from neighbouring code alone.
+- Context: a few whole sentences. No history: link it.
+- Goal: never "better", "improve" or "at least".
+- Out of scope: push the user on this; everyone under-fills it.
+- Acceptance criteria: checkboxes that together prove the Goal without repeating it ("the user can try again", not "add a retry button"). Include the boring ones (translations, tests updated) when relevant.
+- Links: Slack is the exact message, Notion the exact page or section, Figma the exact frame ("select the frame, right-click, Copy link to selection"), one per screen or section touched.
+- AI Details: paths and files, repro steps, constraints, what was already tried, exact technical names. Any language, as technical as needed. When the task touches a shared foundation (theme, routing, translations, auth, anything other modules build on), name the doc section that governs it here, not just the file: Alti will not plan foundation work from neighbouring code alone.
 
 ## Suitability check
 
