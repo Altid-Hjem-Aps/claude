@@ -2,6 +2,19 @@
 
 These are the Altid team rules for issues, pull requests and Slack. They apply to work in Altid repos, Linear and Slack, and to people and agents alike. If any other rule in this file contradicts them, tell the user loudly before you follow either.
 
+## Every message
+
+- The reader is a person who did not follow your work and reads the first line. Write what they must decide or do, and leave out the rest.
+- Say it once, in one place, where the record lives: the state of the work in its Linear issue, the change in its pull request. Slack is for a question a person must answer and for news that changes what the team does. Never repeat in Slack what Linear or GitHub already tells people.
+- Before you mention someone, pick the level:
+  - Act now: work is blocked and only this person can unblock it. One mention, at once, in the thread of the thing.
+  - Act when you can: something waits for this person and blocks nothing. One mention, once.
+  - For your information: nothing for the person to do. No mention and no Slack post.
+- Never remind or bump. When something changes, edit your earlier message. When nothing waits on it any more, delete it or mark it done.
+- A plain sentence first. Raw detail (logs, keys, code names) goes under it in a code block or a fold.
+- Verified or guess: say what you ran or read, and mark everything else as a guess.
+- An agent posts or comments only when its user asked for that message. The user owns what goes out under their name.
+
 ## Issues (Linear)
 
 Use /refine-issue to write and file an issue. This is the format:
@@ -15,6 +28,7 @@ Use /refine-issue to write and file an issue. This is the format:
 - `## Links`: real links on descriptive words, never "see Slack" or a bare number.
 - Technical detail goes in a fold at the bottom: `+++ AI Details` on its own line, the detail, then `+++`.
 - The test: a reader outside the team can say what needs to happen and why within 30 seconds.
+- A comment is the point first, in at most 5 lines. No progress comments.
 
 ## Pull requests
 
@@ -25,31 +39,25 @@ Use /refine-issue to write and file an issue. This is the format:
 What changed and why, in 1 to 3 plain sentences.
 
 Issue: a link to the Linear issue, or "none"
-Test: in Danish, what to do and what should happen, or "intet"
+Test: Åbn Økonomi og træk en konto op over en anden. Rækkefølgen er den samme, når du åbner appen igen.
 Needs: only when real, such as an API deploy or a flag
 
 <details><summary>AI Details</summary>
-The technical part: approach, trade-offs, what was verified and how.
+Only what the code cannot show: why this approach, what was run, what was not.
 </details>
 ```
 
-- The `Test:` line is in clear, simple Danish, with æ, ø and å. It is the instruction for someone who did not make the change: what to do in the product, step by step, and what they should see. No code names, no issue numbers, nothing they would have to look up.
+- The `Test:` line is for a tester who does not work in the code and did not make the change. One or two short Danish sentences, with æ, ø and å: what to do in the product and what should happen. Screens and buttons are named as the product shows them. Never a file, class, flag key or issue number. End with "(kun interne konti)" when the change is behind a flag that is on for internal accounts only. When nobody can see the change, the line is `Test: intet`.
 - No walkthrough of the diff, no file lists, no checklists, no headers.
+- A review is requested on the pull request itself. It goes in Slack only when work is blocked on it.
 - The repo's own CLAUDE.md may require extra lines, such as a test cost line. On those lines it wins.
 
 ## Slack
 
 - An agent posts through altid-slack-mcp, never the official Slack connector.
 - Anything with a body is a short bold topic line with the body as the first reply.
-- Put the point or the question in the first line.
-- At most 5 lines. The rest goes in Linear or Notion, with a link.
+- The point or the question is the first line. At most 5 lines; the rest lives in Linear or Notion, with a link.
 - Reply in the existing thread, in the thread's language.
 - No abbreviations or internal names that need a lookup.
-- Mention only people who must act, each with what you need from them.
-- Never an FYI mention. Never @channel or @here from an agent.
+- Never @channel or @here from an agent.
 - Never ask a person something you can check yourself.
-- No progress updates on your own work unless someone is waiting for it.
-
-## Comments (Linear and GitHub)
-
-- The Slack rules on length and mentions apply: the point first, at most 5 lines, the technical part in an AI Details fold.
