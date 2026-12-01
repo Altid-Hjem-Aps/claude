@@ -6,7 +6,7 @@ These are the Altid team rules for issues, pull requests and Slack. They apply t
 
 - The reader is a person who did not follow your work and reads the first line. Write what they must decide or do, and leave out the rest.
 - Say it once, in one place, where the record lives: the state of the work in its Linear issue, the change in its pull request. Slack is for a question a person must answer and for news that changes what the team does. Never repeat in Slack what Linear or GitHub already tells people.
-- Before you mention someone, pick the level:
+- A person mentions whoever they need. Before an agent mentions someone, it picks the level:
   - Act now: work is blocked and only this person can unblock it. One mention, at once, in the thread of the thing.
   - Act when you can: something waits for this person and blocks nothing. One mention, once.
   - For your information: nothing for the person to do. No mention and no Slack post.
