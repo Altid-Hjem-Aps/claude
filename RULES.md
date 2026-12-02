@@ -9,20 +9,22 @@ These are the Altid team rules for issues, pull requests and Slack. They apply t
 - A person mentions whoever they need. Before an agent mentions someone, it picks the level:
   - Act now: work is blocked and only this person can unblock it. One mention, at once, in the thread of the thing.
   - Act when you can: something waits for this person and blocks nothing. One mention, once.
-  - For your information: nothing for the person to do. No mention and no Slack post.
+  - For your information: nothing for the person to do. No mention.
 - Never remind or bump. When something changes, edit your earlier message. When nothing waits on it any more, delete it or mark it done.
 - A plain sentence first. Raw detail (logs, keys, code names) goes under it in a code block or a fold.
 - Verified or guess: say what you ran or read, and mark everything else as a guess. Done means verified; anything less, say what is left.
 - No time estimates.
 - Never refer to an issue or pull request by its number alone: say what it is, then link it.
 - Only characters a person types on a keyboard: no em-dashes, no arrow symbols.
-- One language per message, never Danish and English mixed. Danish text may keep common English tech terms (deploy, pull request, launch, flag) when there is no everyday Danish word. Danish text uses æ, ø and å, never ae, oe or aa.
+- One language per message, never Danish and English mixed. Danish text may keep common English tech terms (deploy, pull request, launch, flag) when there is no everyday Danish word. Danish text uses æ, ø and å, never ae, oe or aa, and never a plain a or o in their place.
 - An agent posts or comments only when its user asked for that message. The user owns what goes out under their name.
+- Never ask a person something you can check yourself.
 
 ## Issues (Linear)
 
 Use /refine-issue to write and file an issue. This is the format:
 
+- An agent works in Linear through [altid-linear-mcp](https://github.com/Altid-Hjem-Aps/altid-linear-mcp), never the official Linear connector.
 - English. Plain words first, the short form in parentheses after it.
 - Title: a verb plus a concrete result. No internal codes (X9, F-112).
 - `## Context`: what is wrong or missing, who it affects, why it matters. The task, not the solution.
@@ -58,10 +60,9 @@ Only what the code cannot show: why this approach, what was run, what was not.
 
 ## Slack
 
-- An agent posts through altid-slack-mcp, never the official Slack connector.
+- An agent posts through [altid-slack-mcp](https://github.com/Altid-Hjem-Aps/altid-slack-mcp), never the official Slack connector.
 - Anything with a body is a short bold topic line with the body as the first reply.
-- The point or the question is the first line. At most 5 lines; the rest lives in Linear or Notion, with a link.
+- The point or the question is the first line. The reply is at most 5 lines; the rest lives in Linear or Notion, with a link.
 - Reply in the existing thread, in the thread's language.
 - No abbreviations or internal names that need a lookup.
 - Never @channel or @here from an agent.
-- Never ask a person something you can check yourself.
