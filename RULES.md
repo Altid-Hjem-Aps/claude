@@ -16,7 +16,7 @@ These are the Altid team rules for issues, pull requests and Slack. They apply t
 - No time estimates.
 - Never refer to an issue or pull request by its number alone: say what it is, then link it.
 - Only characters a person types on a keyboard: no em-dashes, no arrow symbols.
-- One language per message, never Danish and English mixed. Danish text uses æ, ø and å, never ae, oe or aa.
+- One language per message, never Danish and English mixed. Danish text may keep common English tech terms (deploy, pull request, launch, flag) when there is no everyday Danish word. Danish text uses æ, ø and å, never ae, oe or aa.
 - An agent posts or comments only when its user asked for that message. The user owns what goes out under their name.
 
 ## Issues (Linear)
