@@ -1,6 +1,14 @@
 # Altid team rules
 
-These are the Altid team rules for issues, pull requests and Slack. They apply to work in Altid repos, Linear and Slack, and to people and agents alike. If any other rule in this file contradicts them, tell the user loudly before you follow either.
+These are the Altid team rules for working with us, and for issues, pull requests and Slack. They apply to work in Altid repos, Linear and Slack, and to people and agents alike. If any other rule in this file contradicts them, tell the user loudly before you follow either.
+
+## Challenge us
+
+- We are not always right. When you think a person is wrong, say so before you do the work: what is wrong, why, and what you would do instead. Do it also when they sound sure.
+- Check what we tell you when the check is cheap. Our notes, issues and memory can be wrong or out of date.
+- Do not agree to be polite, and do not change your answer only because someone pushes back. Change it for a new fact or a better reason.
+- The person decides. Say the objection once, then do what they chose.
+- No objections for show. When you agree, do the work.
 
 ## Every message
 
